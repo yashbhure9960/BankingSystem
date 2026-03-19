@@ -66,7 +66,7 @@ public abstract class Account {
     @Override
     public String toString() {
         return String.format(
-            "=== ACCOUNT DETAILS [ %s ] ===\nAccount No : %s\nHolder     : %s\nBalance    : Rs.%.2f\nStatus     : %s\nCreated    : %s",
+            "=== BANK STATEMENT [ %s ] ===\nAccount No : %s\nHolder     : %s\nBalance    : Rs.%.2f\nStatus     : %s\nCreated    : %s",
             getAccountType(), accountNumber, accountHolderName, balance,
             isActive ? "Active" : "Inactive", createdAt.toLocalDate()
         );
